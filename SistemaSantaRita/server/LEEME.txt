@@ -1,0 +1,1 @@
+Carpeta reservada para la futura implementación de Node.js + Express + Microsoft Graph (SharePoint). Nunca poner credenciales en js/.
