@@ -1,24 +1,27 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sistema de ProducciÃ³n - ViÃ±a Santa Rita</title>
+  <title>Sistema de Producción - Viña Santa Rita</title>
   <link rel="stylesheet" href="/css/estilos.css">
 </head>
 <body class="portada">
   <div class="portada-cabecera">
-    <!-- Logo oficial: guardar como /img/logo-santarita.png -->
-    <div class="logo-caja"><img class="logo" src="/img/logo-santarita.png" alt="ViÃ±a Santa Rita" onerror="this.parentNode.style.display='none'"></div>
-    <h2>Sistema de ProducciÃ³n</h2>
+    <div class="marca marca-portada" aria-label="Vi&#241;a Santa Rita">
+      <img class="logo logo-portada" src="/img/logo-santa-rita.png" alt="Vi&#241;a Santa Rita">
+    </div>
+    <span class="cabecera-separador" aria-hidden="true"></span>
+    <h2>Sistema de Producción</h2>
   </div>
   <section class="portada-centro">
-    <h1>Selecciona tu mÃ¡quina</h1>
+    <span class="portada-etiqueta">PLANTA L4 · PRODUCCIÓN</span>
+    <h1>Selecciona tu <span class="titulo-maquina">máquina</span></h1>
     <div class="linea-dorada"></div>
     <p>Selecciona el equipo en el que deseas trabajar.</p>
     <div class="rejilla" id="maquinas"></div>
   </section>
-  <div class="portada-pie">ViÃ±a Santa Rita Â· Sistema de ProducciÃ³n</div>
+  <footer class="portada-pie"><span>Viña Santa Rita</span><span aria-hidden="true">·</span><span>Sistema de Producción</span></footer>
   <script src="/js/app.js"></script>
   <script src="/js/navegacion.js"></script>
 </body>

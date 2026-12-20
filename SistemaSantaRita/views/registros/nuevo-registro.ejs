@@ -1,16 +1,16 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nuevo registro - Sistema de ProducciÃ³n</title>
+  <title>Nuevo registro - Sistema de Producción</title>
   <link rel="stylesheet" href="/css/estilos.css">
 </head>
 <body data-pagina="nuevo">
   <header class="banner"><div class="banner-contenido">
-    <div class="logo-caja"><img class="logo" src="/img/logo-santarita.png" alt="ViÃ±a Santa Rita" onerror="this.parentNode.style.display='none'"></div>
-    <div><h1 id="titulo">Nuevo registro</h1><p id="subtitulo"></p></div>
-    <a class="btn btn-banner" id="volver" href="/">â† Volver al historial</a>
+    <div class="marca marca-cabecera" aria-label="Vi&#241;a Santa Rita"><img class="logo logo-marca" src="/img/logo-santa-rita.png" alt="Vi&#241;a Santa Rita"></div>
+    <div class="banner-titulo"><span class="banner-etiqueta">SISTEMA DE PRODUCCIÓN · LÍNEA 4</span><h1 id="titulo">Nuevo registro</h1><p id="subtitulo"></p></div>
+    <a class="btn btn-banner" id="volver" href="/">← Volver al historial</a>
   </div></header>
   <main class="contenedor">
     <div class="panel">
@@ -18,9 +18,9 @@
         <div class="campo"><label for="campo-id">ID del registro</label><input id="campo-id" disabled></div>
         <div class="campo"><label for="fecha">Fecha</label><input type="date" id="fecha" name="fecha"><span class="mensaje-error" id="error-fecha"></span></div>
         <div class="campo"><label for="hora">Hora</label><input type="time" id="hora" name="hora"><span class="mensaje-error" id="error-hora"></span></div>
-        <div class="campo"><label for="campana">NÃºmero de campaÃ±a</label><input type="text" id="campana" name="campana"><span class="mensaje-error" id="error-campana"></span></div>
+        <div class="campo"><label for="campana">Número de campaña</label><input type="text" id="campana" name="campana"><span class="mensaje-error" id="error-campana"></span></div>
         <div class="campo"><label for="operador">Operador</label><input type="text" id="operador" name="operador"><span class="mensaje-error" id="error-operador"></span></div>
-        <!-- AQUÃ irÃ¡n los campos especÃ­ficos de producciÃ³n de cada mÃ¡quina cuando estÃ©n definidos -->
+        <!-- AQUÁ irán los campos específicos de producción de cada máquina cuando estén definidos -->
         <div class="botones" id="botones-edicion">
           <button class="btn btn-primario" type="submit">Guardar</button>
           <a class="btn btn-claro" id="cancelar" href="#">Cancelar</a>

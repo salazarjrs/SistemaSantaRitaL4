@@ -56,8 +56,10 @@ if (typeof document !== "undefined") {
     if (cont) {
       cont.innerHTML = MAQUINAS.map(function (m) {
         return '<a class="tarjeta" href="' + Rutas.historial(m.id) + '">' +
-          '<span class="icono"><svg viewBox="0 0 24 24">' + ICONOS[m.icono] + '</svg></span><h3>' + m.nombre + '</h3>' +
-          '<span class="btn">Ingresar</span></a>';
+          '<span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true">' + ICONOS[m.icono] + '</svg></span>' +
+          '<h3>' + m.nombre + '</h3><span class="tarjeta-descripcion">Línea 4 · Producción</span>' +
+          '<span class="tarjeta-accion"><span>Ingresar a máquina</span>' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>';
       }).join("");
     }
   });

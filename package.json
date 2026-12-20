@@ -1,0 +1,11 @@
+{
+  "name": "sistema-santarita-l4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Comandos de raíz para el backend de SistemaSantaRita",
+  "scripts": {
+    "dev": "npm --prefix SistemaSantaRita/server run dev",
+    "start": "npm --prefix SistemaSantaRita/server start",
+    "install:server": "npm install --prefix SistemaSantaRita/server"
+  }
+}

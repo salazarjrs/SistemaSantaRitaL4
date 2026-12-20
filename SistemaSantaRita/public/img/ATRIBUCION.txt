@@ -1,0 +1,4 @@
+﻿Fotografía de fondo: “Viña Santa Rita 1.jpg”, tomada en Viña Santa Rita (Alto Jahuel, Buin, Chile).
+Autor: LBM1948. Fuente: https://commons.wikimedia.org/wiki/File:Vi%C3%B1a_Santa_Rita_1.jpg
+Licencia: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+Se usa como fondo con recorte adaptable mediante CSS (cover); la fotografía no fue alterada.

@@ -1,3 +1,28 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Error <%= status %></title><link rel="stylesheet" href="/css/estilos.css"></head>
-<body><main class="contenedor"><section class="panel"><h1>Error <%= status %></h1><p><%= message %></p><a class="btn btn-primario" href="/">Volver al inicio</a></section></main></body></html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Error <%= status %> | Viña Santa Rita</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body class="vista-error">
+  <header class="banner banner-error">
+    <div class="banner-contenido">
+      <div class="marca marca-cabecera" aria-label="Viña Santa Rita">
+        <img class="logo logo-marca" src="/img/logo-santa-rita.png" alt="Viña Santa Rita">
+      </div>
+      <div class="banner-titulo">
+        <span class="banner-etiqueta">SISTEMA DE PRODUCCIÓN</span>
+        <h1>Error <%= status %></h1>
+      </div>
+    </div>
+  </header>
+  <main class="contenedor">
+    <section class="panel panel-error">
+      <p><%= message %></p>
+      <a class="btn btn-primario btn-grande" href="/">Volver al inicio</a>
+    </section>
+  </main>
+</body>
+</html>

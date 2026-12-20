@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -8,16 +8,16 @@
 </head>
 <body data-maquina="capsuladora-l4">
   <header class="banner"><div class="banner-contenido">
-    <div class="logo-caja"><img class="logo" src="/img/logo-santarita.png" alt="ViÃ±a Santa Rita" onerror="this.parentNode.style.display='none'"></div>
-    <div><h1 id="titulo">Registro de Capsuladora L4</h1><p>Historial de registros de producciÃ³n</p></div>
-    <a class="btn btn-banner" id="volver" href="/">â† Volver a mÃ¡quinas</a>
+    <div class="marca marca-cabecera" aria-label="Vi&#241;a Santa Rita"><img class="logo logo-marca" src="/img/logo-santa-rita.png" alt="Vi&#241;a Santa Rita"></div>
+    <div class="banner-titulo"><span class="banner-etiqueta">SISTEMA DE PRODUCCIÓN · LÍNEA 4</span><h1 id="titulo">Registro de Capsuladora L4</h1><p>Historial de registros de producción</p></div>
+    <a class="btn btn-banner" id="volver" href="/">← Volver a máquinas</a>
   </div></header>
   <main class="contenedor">
-    <div class="aviso-prueba">âš  Datos de prueba: estos registros son demostrativos, no son registros reales de producciÃ³n.</div>
+    <div class="aviso-prueba">⚠ Datos de prueba: estos registros son demostrativos, no son registros reales de producción.</div>
     <div class="estadisticas">
       <div class="stat"><span>Total de registros</span><strong id="stat-total">0</strong></div>
-      <div class="stat"><span>MÃ¡quina seleccionada</span><strong id="stat-maquina"></strong></div>
-      <div class="stat"><span>Ãšltimo registro ingresado</span><strong id="stat-ultimo"></strong></div>
+      <div class="stat"><span>Máquina seleccionada</span><strong id="stat-maquina"></strong></div>
+      <div class="stat"><span>Último registro ingresado</span><strong id="stat-ultimo"></strong></div>
     </div>
     <div class="panel-herramientas">
       <input type="text" id="buscar" placeholder="Buscar por ID" inputmode="numeric">
@@ -28,7 +28,7 @@
     <p class="resumen" id="resumen"></p>
     <div class="tabla-envoltorio">
       <table>
-        <thead><tr><th>ID</th><th>Fecha</th><th>Hora</th><th>NÃºmero de campaÃ±a</th><th>Operador</th><th>Acciones</th></tr></thead>
+        <thead><tr><th>ID</th><th>Fecha</th><th>Hora</th><th>Número de campaña</th><th>Operador</th><th>Acciones</th></tr></thead>
         <tbody id="cuerpo"></tbody>
       </table>
       <p class="vacio" id="sin-resultados" hidden>No se encontraron registros</p>
